@@ -4,6 +4,23 @@ Find the UTC hours that two cities share on a given 2027 date. Returns JSON with
 
 [City list and planner](https://hourloom-planner.vercel.app/#cities) | [Calendar and method](https://hourloom-planner.vercel.app/data/) | [JSON](https://hourloom-planner.vercel.app/overlaps-2027.json) | [CSV](https://hourloom-planner.vercel.app/overlaps-2027.csv)
 
+## Use with an AI assistant
+
+[Review the Hourloom meeting window skill](skills/hourloom-meeting-window/SKILL.md).
+It uses the public calendar or a local copy. No calendar access, invitations or private meeting data are needed.
+
+> Find a fixed 60-minute UTC slot for London, New York and Berlin on March 10, 17 and 31, 2027. Use 09:00 to 17:00 local hours. Show the start and end in each city, including any clock changes.
+
+The common window across the three dates is 14:00 to 15:00 UTC. Adding Berlin rules out a 15:00 UTC start on March 31.
+
+Optional installation for compatible agents:
+
+```sh
+npx skills add NikitaPichuev/hourloom-cli --skill hourloom-meeting-window
+```
+
+Only the linked SKILL.md is licensed under MIT. This does not license the CLI, website or data.
+
 ## The March scheduling trap
 
 New York and London change clocks on different weekends. For a fixed 09:00 to 17:00 workday, the shared time is **14:00 to 17:00 UTC** on March 10, **13:00 to 17:00 UTC** on March 17 and **13:00 to 16:00 UTC** on March 31. Compare the dates yourself with Node.js 22+:
