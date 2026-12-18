@@ -1,0 +1,25 @@
+# Hourloom CLI
+
+Find the UTC hours that two cities share on a given 2027 date. Returns JSON with each time window, total minutes, the last date the schedule stays the same, and a link to the interactive planner. Covers 153 pairs of 18 cities.
+
+[City list and planner](https://hourloom-planner.vercel.app/#cities) | [Calendar and method](https://hourloom-planner.vercel.app/data/) | [JSON](https://hourloom-planner.vercel.app/overlaps-2027.json) | [CSV](https://hourloom-planner.vercel.app/overlaps-2027.csv)
+
+## The March scheduling trap
+
+New York and London change clocks on different weekends. For a fixed 09:00 to 17:00 workday, the shared time is **14:00 to 17:00 UTC** on March 10, **13:00 to 17:00 UTC** on March 17 and **13:00 to 16:00 UTC** on March 31. Compare the dates yourself with Node.js 22+:
+
+```sh
+node hourloom.mjs london new-york 2027-03-10
+node hourloom.mjs london new-york 2027-03-17
+node hourloom.mjs london new-york 2027-03-31
+```
+
+## Offline
+
+Download the JSON once and pass it as the last argument to work offline:
+
+```sh
+node hourloom.mjs kathmandu london 2027-07-14 overlaps-2027.json
+```
+
+No packages or signup. Without a local file the CLI fetches the public calendar once. The date and cities stay local. An empty list means no common working hours. All windows are end-exclusive. Dates are in UTC, not the local calendar of either participant. The 15-minute model uses IANA time zones and includes weekends and holidays. Confirm availability and local dates before booking.
