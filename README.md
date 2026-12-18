@@ -6,6 +6,8 @@ Find the UTC hours that two cities share on a given 2027 date. Returns JSON with
 
 ## Use with an AI assistant
 
+[Plan a recurring call with your assistant](https://promptbrowse.com/p/HIHZc5TH) (no install). Enter two supported cities, dates in 2027 and the duration in minutes, then copy the prompt or choose **Open in ChatGPT**. No attendee names needed.
+
 [Review the Hourloom meeting window skill](skills/hourloom-meeting-window/SKILL.md).
 It uses the public calendar or a local copy. No calendar access, invitations or private meeting data are needed.
 
