@@ -1,8 +1,18 @@
 # Hourloom CLI
 
-Find the UTC hours that two cities share on a given 2027 date. Returns JSON with each time window, total minutes, the last date the schedule stays the same, and a link to the interactive planner. Covers 153 pairs of 18 cities.
+Find the UTC hours that two cities share on a given 2027 date. Returns JSON with each time window, total minutes, the last date the schedule stays the same, and a link to the interactive planner. Covers 7,750 pairs of 125 cities.
 
 [City list and planner](https://hourloom-planner.vercel.app/#cities) | [Calendar and method](https://hourloom-planner.vercel.app/data/) | [JSON](https://hourloom-planner.vercel.app/overlaps-2027.json) | [CSV](https://hourloom-planner.vercel.app/overlaps-2027.csv)
+
+## Check a work week in your agent
+
+[Connect Claude Code, Cursor, Codex or ChatGPT](https://hourloom-planner.vercel.app/from-hourloom-cli/#install) · [Network and release checks](https://chainfold-index.vercel.app/from-hourloom-cli/) · [Health checks](https://github.com/NikitaPichuev/chainfold-cli/actions/workflows/services.yml)
+
+The planner and Chainfold share one read-only MCP server. Install it once. The CLI below still works independently. No calendar permissions or participant details are needed.
+
+> Use plan for London and New York, March 19 through March 22, 2027 UTC. Both teams work Monday to Friday, 09:00-17:00 local. Find a 60-minute call. Report every eligible date and the first start in each city.
+
+Expected: Friday the 19th and Monday the 22nd. The earliest start each day is 13:00 in London and 09:00 in New York. The Saturday and Sunday must not appear. This checks working hours, not real calendar availability.
 
 ## Use with an AI assistant
 
