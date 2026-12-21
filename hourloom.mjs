@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 import {readFile} from 'node:fs/promises';
 
-const origin = 'https://hourloom-planner.vercel.app';
+const origin = 'https://hourloom.top';
 const [a,b,date,file,...extra] = process.argv.slice(2);
 if (!date || extra.length || a === '--help') {
   console.log('Usage: node hourloom.mjs <city-slug> <city-slug> 2027-MM-DD [overlaps-2027.json]');

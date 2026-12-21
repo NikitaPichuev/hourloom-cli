@@ -2,11 +2,11 @@
 
 Find the UTC hours that two cities share on a given 2027 date. Returns JSON with each time window, total minutes, the last date the schedule stays the same, and a link to the interactive planner. Covers 7,750 pairs of 125 cities.
 
-[City list and planner](https://hourloom-planner.vercel.app/#cities) | [Calendar and method](https://hourloom-planner.vercel.app/data/) | [JSON](https://hourloom-planner.vercel.app/overlaps-2027.json) | [CSV](https://hourloom-planner.vercel.app/overlaps-2027.csv)
+[City list and planner](https://hourloom.top/#cities) | [Calendar and method](https://hourloom.top/data/) | [JSON](https://hourloom.top/overlaps-2027.json) | [CSV](https://hourloom.top/overlaps-2027.csv)
 
 ## Check a work week in your agent
 
-[Connect Claude Code, Cursor, Codex or ChatGPT](https://hourloom-planner.vercel.app/from-hourloom-cli/#install) · [Network and release checks](https://chainfold-index.vercel.app/from-hourloom-cli/) · [Health checks](https://github.com/NikitaPichuev/chainfold-cli/actions/workflows/services.yml)
+[Connect Claude Code, Cursor, Codex or ChatGPT](https://hourloom.top/from-hourloom-cli/#install) · [Network and release checks](https://chainfold.top/from-hourloom-cli/) · [Health checks](https://github.com/NikitaPichuev/chainfold-cli/actions/workflows/services.yml)
 
 The planner and Chainfold share one read-only MCP server. Install it once. The CLI below still works independently. No calendar permissions or participant details are needed.
 
