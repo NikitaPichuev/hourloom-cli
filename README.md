@@ -14,6 +14,12 @@ The planner and Chainfold share one read-only MCP server. Install it once. The C
 
 Expected: Friday the 19th and Monday the 22nd. The earliest start each day is 13:00 in London and 09:00 in New York. The Saturday and Sunday must not appear. This checks working hours, not real calendar availability.
 
+## Test a workshop across midnight
+
+> Sydney and Auckland work 09:00-17:00 local. Can five uninterrupted hours fit entirely on January 13, 2027 UTC? Try the same date in Sydney instead, then July 14 UTC. Give the longest block and the earliest valid slot with dates at both ends in all three zones.
+
+All three have 360 shared minutes. The longest blocks are 240, 360 and 300 minutes respectively. For the Sydney date, check January 12 and 13 UTC together: 22:00 on the 12th to 03:00 on the 13th works. July 14 UTC fits exactly at 00:00-05:00.
+
 ## Use with an AI assistant
 
 [Plan a recurring call with your assistant](https://promptbrowse.com/p/HIHZc5TH) (no install). Enter two supported cities, dates in 2027 and the duration in minutes, then copy the prompt or choose **Open in ChatGPT**. No attendee names needed.
