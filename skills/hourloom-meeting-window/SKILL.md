@@ -49,7 +49,15 @@ if possible and label the fallback. Do not extrapolate the 2027 calendar.
   60-minute call can start at 14:00 or 15:00 UTC on all three dates.
 - Sydney and Auckland, January 13 UTC: 00:00-04:00 and 22:00-24:00.
   At 22:00 UTC it is January 14 in both cities. Those two windows on
-  January 13 UTC are not a single six-hour slot.
+  January 13 UTC are not a single six-hour slot. The longest is 240
+  minutes, so a continuous five-hour workshop cannot fit that UTC day.
+- If the date is January 13 in Sydney instead, the longest block is 360
+  minutes. The earliest five hours run from January 12 22:00 UTC to
+  January 13 03:00 UTC: January 13 09:00-14:00 Sydney and 11:00-16:00
+  Auckland. Check the local date at both ends, not just the clock times.
+- July 14 UTC: the longest block is 300 of 360 shared minutes. The
+  workshop fits exactly at 00:00-05:00 UTC, July 14 10:00-15:00 Sydney
+  and July 14 12:00-17:00 Auckland.
 
 ## MIT License (this SKILL.md only)
 
