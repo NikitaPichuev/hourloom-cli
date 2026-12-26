@@ -4,6 +4,20 @@ Find the UTC hours that two cities share on a given 2027 date. Returns JSON with
 
 [City list and planner](https://hourloom.top/#cities) | [Calendar and method](https://hourloom.top/data/) | [JSON](https://hourloom.top/overlaps-2027.json) | [CSV](https://hourloom.top/overlaps-2027.csv)
 
+## Embed in a website
+
+[Live preview and HTML generator](https://hourloom.top/integrations/) · [Browser extension](https://hourloom.top/integrations/#extension)
+
+Use [embed.mjs](./embed.mjs) in a static site build or a JavaScript application. No packages, credentials or build-time network requests. Example:
+
+```js
+import { embed } from './embed.mjs';
+const html = embed({ a: 'london', b: 'tokyo', lang: 'en', theme: 'dark' });
+console.log(html);
+```
+
+Paste the generated iframe into a page that permits frames from `https://hourloom.top`. It loads a hosted tool when viewed. The next slot uses weekdays from 09:00 to 17:00 in both cities, not actual calendars. Choose `en`, `ru`, `es` or `zh`, and `light` or `dark`. Unrecognized options for these fields and unknown slugs are rejected. The offline toolbar ZIP is a separate manual install, not an app store listing.
+
 ## Check a work week in your agent
 
 [Connect Claude Code, Cursor, Codex or ChatGPT](https://hourloom.top/from-hourloom-cli/#install) · [Network and release checks](https://chainfold.top/from-hourloom-cli/) · [Health checks](https://github.com/NikitaPichuev/chainfold-cli/actions/workflows/services.yml)
